@@ -122,6 +122,15 @@ module Microtest
     # can be used in calls without having to re-evaluate them.
     macro reflect_tuple(expression)
       {% if expression.is_a?(Call) %}
+        {% positional_args = expression.args.reject { |arg| arg.is_a?(DoubleSplat) } %}
+        {% double_splats = expression.args.select { |arg| arg.is_a?(DoubleSplat) } %}
+
+        # Crystal evaluates double splats before the receiver and other arguments.
+        %double_splats = Tuple.new(
+          {% for arg in double_splats %}
+            {{arg.exp}},
+          {% end %}
+        )
 
         {% if expression.receiver.is_a?(Nop) %}
           %receiver = {
@@ -133,13 +142,13 @@ module Microtest
         {% end %}
 
         %args = Tuple.new(
-          {% for arg in expression.args %}
+          {% for arg in positional_args %}
             Microtest::PowerAssert.reflect_tuple({{ arg }}),
           {% end %}
         )
 
         %arg_vals = %args.map(&.[:value])
-        %arg_nodes = {% if expression.args.size > 0 %}
+        %arg_nodes = {% if positional_args.size > 0 %}
             %args.map(&.[:node].as(Microtest::PowerAssert::Node)).to_a
           {% else %}
             [] of Microtest::PowerAssert::Node
@@ -147,6 +156,12 @@ module Microtest
 
 
         %named_args = [] of Microtest::PowerAssert::NamedArgNode
+
+        %double_splats.each do |args|
+          args.each do |name, value|
+            %named_args.push(Microtest::PowerAssert::NamedArgNode.new(name.to_s, value))
+          end
+        end
 
         # This tuple will contain the actual values, not reflection-nodes (NamedArgNode)
         # We need this to pass it to the actual invocation of the Call
@@ -170,9 +185,23 @@ module Microtest
         {% end %}
 
         %value = {% if expression.receiver.is_a?(Nop) %}
-            {{expression.name}}(*%arg_vals, **%na {% unless expression.block_arg.is_a?(Nop) %}, &{{expression.block_arg}}{% end %}) {{expression.block}}
+            {{expression.name}}(
+              *%arg_vals,
+              {% for _, index in double_splats %}
+                **%double_splats[{{index}}],
+              {% end %}
+              **%na,
+              {% unless expression.block_arg.is_a?(Nop) %}&{{expression.block_arg}}{% end %}
+            ) {{expression.block}}
           {% else %}
-            %receiver[:value].{{expression.name}}(*%arg_vals, **%na {% unless expression.block_arg.is_a?(Nop) %}, &{{expression.block_arg}}{% end %}) {{expression.block}}
+            %receiver[:value].{{expression.name}}(
+              *%arg_vals,
+              {% for _, index in double_splats %}
+                **%double_splats[{{index}}],
+              {% end %}
+              **%na,
+              {% unless expression.block_arg.is_a?(Nop) %}&{{expression.block_arg}}{% end %}
+            ) {{expression.block}}
           {% end %}
 
         {
