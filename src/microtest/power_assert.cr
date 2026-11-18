@@ -169,9 +169,9 @@ module Microtest
         {% end %}
 
         %value = {% if expression.receiver.is_a?(Nop) %}
-            {{expression.name}}(*%arg_vals, **%na) {{expression.block}}
+            {{expression.name}}(*%arg_vals, **%na {% unless expression.block_arg.is_a?(Nop) %}, &{{expression.block_arg}}{% end %}) {{expression.block}}
           {% else %}
-            %receiver[:value].{{expression.name}}(*%arg_vals, **%na) {{expression.block}}
+            %receiver[:value].{{expression.name}}(*%arg_vals, **%na {% unless expression.block_arg.is_a?(Nop) %}, &{{expression.block_arg}}{% end %}) {{expression.block}}
           {% end %}
 
         {
