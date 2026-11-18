@@ -47,11 +47,15 @@ module Microtest
 
       private def simplify_value(n : Node, max_length = 64) : String
         n.wrapper.simplified_value(max_length)
+      rescue error
+        "<inspection failed: #{error.class.name}>"
       end
 
       # Inspect each concrete value through a fixed return type.
       private def inspected(wrapper : Value) : String
         wrapper.inspected
+      rescue error
+        "<inspection failed: #{error.class.name}>"
       end
 
       private def literal(node : TerminalNode) : String
