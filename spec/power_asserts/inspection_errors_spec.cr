@@ -65,6 +65,13 @@ describe PowerAssertInspectionErrors do
     assert value.inspections == 1
   end
 
+  test "named inspection failures retain the assertion" do
+    value = Uninspectable.new
+    error = failure(reject(n: value))
+    assert error.message.not_nil!.includes?("n: <inspection failed:")
+    assert value.inspections == 1
+  end
+
   test "array simplification handles inspection failure without retrying" do
     value = Uninspectable.new
     error = failure([value, 1].empty?)

@@ -77,13 +77,14 @@ module Microtest
       private def call_only(node : CallNode) : String
         rv = node.receiver.wrapper.truthy?
         rstr = simplify_value(node.receiver)
+        infix = node.operator? && node.named_arguments.empty? && (!node.comparator? || node.arguments.size == 1)
 
         simpler_exp = String.build do |s|
           if rv
             s << rstr
           end
 
-          if node.operator?
+          if infix
             s << " "
             s << node.method_name
             s << " "
@@ -92,10 +93,12 @@ module Microtest
             s << node.method_name
           end
 
-          if !node.arguments.empty?
-            s << "(" if !node.operator?
+          if !node.arguments.empty? || !node.named_arguments.empty?
+            s << "(" if !infix
             s << node.arguments.join(", ") { |arg| inspected(arg.wrapper) }
-            s << ")" if !node.operator?
+            s << ", " if !node.arguments.empty? && !node.named_arguments.empty?
+            s << node.named_arguments.join(", ") { |arg| "#{arg.name}: #{inspected(arg.wrapper)}" }
+            s << ")" if !infix
           end
         end
 
