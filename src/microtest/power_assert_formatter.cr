@@ -18,7 +18,7 @@ module Microtest
 
       def call(node : Node) : String
         if node.is_a?(CallNode)
-          if node.comparator?
+          if node.comparator? && node.arguments.size == 1 && node.named_arguments.empty?
             call_compare(node)
           else
             call_only(node)

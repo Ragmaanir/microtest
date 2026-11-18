@@ -79,6 +79,7 @@ module Microtest
       getter method_name : String
       getter receiver : Node
       getter arguments : Array(Node)
+      getter named_arguments : Array(NamedArgNode)
 
       def initialize(@method_name : String, expression : String, value : T,
                      @receiver : Node, @arguments : Array(Node),
