@@ -10,6 +10,10 @@ describe Microtest::StringUtils do
     assert StringUtils.diff_index("ax", "xx") == 0
     assert StringUtils.diff_index("aa", "ax") == 1
     assert StringUtils.diff_index("aax", "axa") == 1
+    assert StringUtils.diff_index("", "a") == 0
+    assert StringUtils.diff_index("abc", "abcd") == 3
+    assert StringUtils.diff_index("abcd", "abc") == 3
+    assert StringUtils.diff_index("ä", "äb") == 1
   end
 
   test "split_at" do

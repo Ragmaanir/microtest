@@ -6,7 +6,7 @@ module Microtest
       left.each_char.with_index do |char, index|
         return index if char != right_chars.next
       end
-      nil
+      right_chars.next.is_a?(Iterator::Stop) ? nil : left.size
     end
 
     # split the string into three parts: before, at, and after the passed index
