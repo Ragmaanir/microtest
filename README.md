@@ -30,7 +30,7 @@ development_dependencies:
     version: ~> 1.2.9
 ```
 
-And add this to your `spec_helper.rb`:
+And add this to your `spec_helper.cr`:
 
 ```crystal
 require "microtest"
