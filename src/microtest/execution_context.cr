@@ -42,7 +42,7 @@ module Microtest
     end
 
     def success?
-      !(failures? || aborted?)
+      !(failures? || halted?)
     end
 
     def manually_abort!

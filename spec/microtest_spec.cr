@@ -121,4 +121,12 @@ describe Microtest do
     assert results["FocusTest#in_focus"]["type"] == "Microtest::TestSuccess"
     assert !results.as_h.has_key?("FocusTest#not_in_focus")
   end
+
+  test "manual cancellation makes the run unsuccessful" do
+    ctx = Microtest::ExecutionContext.new([] of Microtest::Reporter, [] of Microtest::Test.class, 1_u32)
+    assert ctx.success?
+    ctx.manually_abort!
+    assert ctx.manually_aborted?
+    assert !ctx.success?
+  end
 end
