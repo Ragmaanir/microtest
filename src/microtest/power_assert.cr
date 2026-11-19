@@ -236,6 +236,7 @@ module Microtest
     end
 
     macro assert(expression)
+      {{expression}} if typeof({{expression}}) == NoReturn
       %result = Microtest::PowerAssert.reflect_tuple({{ expression }})
 
       if %result[:value]
