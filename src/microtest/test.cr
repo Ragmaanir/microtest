@@ -47,26 +47,36 @@ module Microtest
 
       test_exc = nil
       test_executed = false
+      cleanup_error = nil
 
       begin
         around_hooks do
-          before_hooks
-
           begin
-            block.call
-          rescue ex : AssertionFailure | SkipException
-            test_exc = ex
-          rescue ex : Exception
-            test_exc = UnexpectedError.new(ex)
-          ensure
-            test_executed = true
-          end
+            before_hooks
 
-          after_hooks
+            begin
+              block.call
+            rescue ex : AssertionFailure | SkipException
+              test_exc = ex
+            rescue ex : Exception
+              test_exc = UnexpectedError.new(ex)
+            ensure
+              test_executed = true
+            end
+          ensure
+            begin
+              after_hooks
+            rescue ex : Exception
+              cleanup_error = ex
+            end
+          end
+          if error = cleanup_error
+            raise error
+          end
         end
         raise "Around hook did not execute the test" unless test_executed
       rescue e
-        context.abort!(AbortionInfo.new(meth, e))
+        context.abort!(AbortionInfo.new(meth, e, e.same?(cleanup_error) ? nil : cleanup_error))
       end
 
       duration = Time.local - time

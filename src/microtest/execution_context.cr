@@ -1,9 +1,10 @@
 module Microtest
   class AbortionInfo
     getter exception : Exception
+    getter cleanup_exception : Exception?
     getter test : TestMethod
 
-    def initialize(@test, @exception)
+    def initialize(@test, @exception, @cleanup_exception = nil)
     end
   end
 

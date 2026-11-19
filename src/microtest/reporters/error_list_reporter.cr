@@ -21,6 +21,10 @@ module Microtest
       if a = ctx.abortion_info
         br
         writeln(exception_to_string(a.exception))
+        if cleanup = a.cleanup_exception
+          writeln("Additionally, cleanup failed:")
+          writeln(exception_to_string(cleanup))
+        end
       end
     end
 

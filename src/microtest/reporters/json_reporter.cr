@@ -18,11 +18,12 @@ module Microtest
         manually_aborted: ctx.manually_aborted?,
         abortion:         if a = ctx.abortion_info
           {
-            :suite       => a.test.suite.name,
-            :test_name   => a.test.name,
-            :test_method => a.test.method_name,
-            :message     => a.exception.message,
-            :backtrace   => a.exception.backtrace?,
+            :suite             => a.test.suite.name,
+            :test_name         => a.test.name,
+            :test_method       => a.test.method_name,
+            :message           => a.exception.message,
+            :backtrace         => a.exception.backtrace?,
+            :cleanup_exception => a.cleanup_exception.try { |ex| serialize_exception(ex) },
           }
         end,
         total_count:    ctx.total_tests,
