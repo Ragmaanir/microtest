@@ -1,4 +1,15 @@
 module Microtest
+  class CleanupErrors < Exception
+    getter exceptions : Array(Exception)
+
+    def initialize(local : Exception, inherited : Exception)
+      @exceptions = [local, inherited].flat_map do |error|
+        error.is_a?(CleanupErrors) ? error.exceptions : [error]
+      end
+      super("#{@exceptions.size} cleanup hooks failed")
+    end
+  end
+
   abstract class TestException < Exception
     def initialize(msg : String)
       super(msg)

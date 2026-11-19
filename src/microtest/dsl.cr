@@ -29,8 +29,22 @@ module Microtest
     macro after(&block)
       register_hook :after
       def after_hooks
-        {{block.body}}
-        super
+        %local_error = nil
+        begin
+          {{block.body}}
+        rescue %error
+          %local_error = %error
+        ensure
+          begin
+            super
+          rescue %inherited_error
+            if %local_error
+              raise Microtest::CleanupErrors.new(%local_error, %inherited_error)
+            end
+            raise %inherited_error
+          end
+        end
+        raise %local_error if %local_error
       end
     end
 

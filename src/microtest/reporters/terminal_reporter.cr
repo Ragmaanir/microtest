@@ -49,6 +49,10 @@ module Microtest
     end
 
     private def exception_to_string(ex : Exception, highlight : String? = nil) : String
+      if ex.is_a?(CleanupErrors)
+        return ex.exceptions.join("\n") { |error| exception_to_string(error, highlight) }
+      end
+
       String.build { |io|
         io << ex.message.colorize(:red)
         io << "\n"

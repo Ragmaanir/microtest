@@ -23,6 +23,7 @@ module Microtest
             :test_method       => a.test.method_name,
             :message           => a.exception.message,
             :backtrace         => a.exception.backtrace?,
+            :exceptions        => cleanup_exceptions(a.exception),
             :cleanup_exception => a.cleanup_exception.try { |ex| serialize_exception(ex) },
           }
         end,
@@ -60,6 +61,21 @@ module Microtest
     end
 
     def serialize_exception(e : Exception)
+      entry = serialize_single_exception(e)
+      if exceptions = cleanup_exceptions(e)
+        entry.merge({exceptions: exceptions})
+      else
+        entry
+      end
+    end
+
+    private def cleanup_exceptions(e : Exception)
+      e.as?(CleanupErrors).try do |errors|
+        errors.exceptions.map { |error| serialize_single_exception(error) }
+      end
+    end
+
+    private def serialize_single_exception(e : Exception)
       {
         message:   e.to_s,
         class:     e.class.name,
