@@ -78,4 +78,26 @@ describe Microtest::BacktracePrinter do
     printer = Microtest::BacktracePrinter.new
     printer.call(e.backtrace, colorize: false)
   end
+
+  test "missing source paths are optional" do
+    assert Microtest.find_crystal_root_path([] of String).nil?
+    assert Microtest.find_crystal_root_path(["program in 'main'"]).nil?
+  end
+
+  test "unrecognized and empty backtraces have a fallback" do
+    printer = Microtest::BacktracePrinter.new
+    assert printer.call(["native frame"]) == "native frame\n"
+    assert printer.call([] of String) == "(no backtrace)\n"
+  end
+
+  test "test programs run without debug information" do
+    result = record_test(flags: ["--no-debug"]) do
+      describe WithoutDebug do
+        test "works" do
+          assert true
+        end
+      end
+    end
+    assert result.success?
+  end
 end

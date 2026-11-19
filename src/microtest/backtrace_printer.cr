@@ -1,7 +1,8 @@
 module Microtest
-  def self.find_crystal_root_path : String
+  def self.find_crystal_root_path(backtrace = caller) : String?
     # find the backtrace entry for crystals main method
-    first_entry = caller.reverse.find { |l| %r{in 'main'} === l } || Microtest.bug("Could not determine crystal path from caller backtrace")
+    first_entry = backtrace.reverse.find { |l| %r{in 'main'} === l }
+    return unless first_entry
 
     # file:line:column in 'symbol'
     # (backtraces on MSVC do not have column numbers)
@@ -14,7 +15,8 @@ module Microtest
     parts = Path.new(raw_path).parts
 
     # Move up from /???/crystal-1.16.0-1/share/crystal/src/crystal/system/unix/main.cr
-    while parts.last != "src"
+    while parts.last? != "src"
+      return if parts.empty?
       parts.pop
     end
 
@@ -40,13 +42,14 @@ module Microtest
     record(Entry, kind : Symbol, path : String, line : Int32, func : String)
 
     def self.classify_path(path : String) : Symbol
-      case path
-      when .starts_with?(PROJECT_LIB_DIR)  then :lib
-      when .starts_with?(PROJECT_SRC_DIR)  then :app
-      when .starts_with?(PROJECT_SPEC_DIR) then :spec
-      when .starts_with?(CRYSTAL_DIR)      then :crystal
-      when .starts_with?("eval")           then :eval
-      else                                      :unknown
+      crystal_dir = CRYSTAL_DIR
+      case
+      when path.starts_with?(PROJECT_LIB_DIR)            then :lib
+      when path.starts_with?(PROJECT_SRC_DIR)            then :app
+      when path.starts_with?(PROJECT_SPEC_DIR)           then :spec
+      when crystal_dir && path.starts_with?(crystal_dir) then :crystal
+      when path.starts_with?("eval")                     then :eval
+      else                                                    :unknown
       end
     end
 
@@ -57,7 +60,7 @@ module Microtest
                     when :lib     then path.sub(PROJECT_LIB_DIR, "LIB: lib")
                     when :app     then path.sub(PROJECT_SRC_DIR, "APP: src")
                     when :spec    then path.sub(PROJECT_SPEC_DIR, "SPEC: spec")
-                    when :crystal then path.sub(CRYSTAL_DIR, "CRY: ")
+                    when :crystal then path.sub(CRYSTAL_DIR.not_nil!, "CRY: ")
                     when :eval    then "EVAL: #{path}"
                     when :unknown
                       {% if env("BACKTRACE_ERRORS") %}
@@ -73,6 +76,9 @@ module Microtest
 
     def call(backtrace : Array(String), highlight : String? = nil, colorize : Bool = Termart.color_default?) : String
       entries = simplify(backtrace)
+      if entries.empty?
+        return backtrace.empty? ? "(no backtrace)\n" : backtrace.join("\n") + "\n"
+      end
 
       list = entries.map do |entry|
         Termart.string(colorize) { |t|
