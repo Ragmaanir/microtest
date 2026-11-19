@@ -107,4 +107,26 @@ describe MicrotestHooks do
 
     ORDER
   end
+
+  {% for hook in ["before", "after", "around"] %}
+    test "duplicate local {{hook.id}} hooks are rejected" do
+      result, _, stderr = run_block do
+        describe DuplicateHook do
+          {{hook.id}} { }
+          {{hook.id}} { }
+        end
+      end
+      assert !result.success?
+      assert stderr.to_s.includes?("Duplicate {{hook.id}} hook")
+    end
+
+    test "duplicate global {{hook.id}} hooks are rejected" do
+      result, _, stderr = run_block do
+        Microtest.{{hook.id}} { }
+        Microtest.{{hook.id}} { }
+      end
+      assert !result.success?
+      assert stderr.to_s.includes?("Duplicate {{hook.id}} hook")
+    end
+  {% end %}
 end

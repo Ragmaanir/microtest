@@ -1,6 +1,16 @@
 module Microtest
   module TestClassDSL
+    macro register_hook(kind)
+      {% marker = "__microtest_#{kind.id}_hook_defined" %}
+      {% if @type.methods.any? { |method| method.name == marker } %}
+        {% raise "Duplicate #{kind.id} hook in #{@type}" %}
+      {% end %}
+      private def {{marker.id}}
+      end
+    end
+
     macro around(&block)
+      register_hook :around
       def around_hooks(&block)
         super do
           {{block.body}}
@@ -9,6 +19,7 @@ module Microtest
     end
 
     macro before(&block)
+      register_hook :before
       def before_hooks
         super
         {{block.body}}
@@ -16,6 +27,7 @@ module Microtest
     end
 
     macro after(&block)
+      register_hook :after
       def after_hooks
         {{block.body}}
         super

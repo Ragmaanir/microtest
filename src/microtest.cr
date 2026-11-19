@@ -36,6 +36,7 @@ module Microtest
   module GlobalHookDSL
     macro around(&block)
       class Microtest::Test
+        register_hook :around
         def around_hooks(&block)
           {{block.body}}
         end
@@ -44,6 +45,7 @@ module Microtest
 
     macro before(&block)
       class Microtest::Test
+        register_hook :before
         def before_hooks
           {{block.body}}
         end
@@ -52,6 +54,7 @@ module Microtest
 
     macro after(&block)
       class Microtest::Test
+        register_hook :after
         def after_hooks
           {{block.body}}
         end
