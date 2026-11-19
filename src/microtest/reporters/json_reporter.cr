@@ -36,7 +36,7 @@ module Microtest
     end
 
     private def convert_test_results(ctx : ExecutionContext)
-      ctx.results.reduce({} of String => Hash(String, String)) do |hash, res|
+      ctx.results.to_h do |res|
         entry = {
           :suite       => res.test.suite.name,
           :test_name   => res.test.name,
@@ -54,7 +54,7 @@ module Microtest
           entry = entry.merge({:exception => json})
         end
 
-        hash.merge({res.test.full_name => entry})
+        {res.test.full_name, entry}
       end
     end
 
