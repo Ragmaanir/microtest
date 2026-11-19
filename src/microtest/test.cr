@@ -64,6 +64,7 @@ module Microtest
 
           after_hooks
         end
+        raise "Around hook did not execute the test" unless test_executed
       rescue e
         context.abort!(AbortionInfo.new(meth, e))
       end
