@@ -25,11 +25,12 @@ describe Microtest::Termart do
   test "grouped_lines with color" do
     res = grouped_lines(["A: aaa"], RED, colorize: true)
 
-    assert res == %{\e[38;2;220;0;0m◆\e[39m A: aaa\n}
+    # Crystal versions use either a full reset (0) or a foreground reset (39).
+    assert res.gsub("\e[0m", "\e[39m") == %{\e[38;2;220;0;0m◆\e[39m A: aaa\n}
 
     res = grouped_lines(["A: aaa", "B: bbb", "C: ccc"], RED, colorize: true)
 
-    assert res == <<-STR
+    assert res.gsub("\e[0m", "\e[39m") == <<-STR
     \e[38;2;220;0;0m┏\e[39m A: aaa
     \e[38;2;220;0;0m┃\e[39m B: bbb
     \e[38;2;220;0;0m┗\e[39m C: ccc\n
