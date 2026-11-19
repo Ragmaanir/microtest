@@ -11,7 +11,7 @@ module Microtest
       ms = ctx.duration.total_milliseconds
 
       io << {
-        using_focus:      Test.using_focus?,
+        using_focus:      ctx.focus?,
         seed:             ctx.random_seed,
         success:          ctx.success?,
         aborted:          ctx.aborted?,

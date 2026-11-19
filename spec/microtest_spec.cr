@@ -117,6 +117,7 @@ describe Microtest do
 
     results = result.json["results"]
 
+    assert result.json["using_focus"] == true
     assert results["FocusTest#in_focus"]["type"] == "Microtest::TestSuccess"
     assert !results.as_h.has_key?("FocusTest#not_in_focus")
   end
