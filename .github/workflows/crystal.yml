@@ -7,31 +7,38 @@ on:
   schedule:
     - cron: "30 16 1 * *" # every first of the month at 16:30
 
+permissions:
+  contents: read
+
 jobs:
   test:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
-        # crystal: [latest, nightly]
-        crystal: [latest] # nightly breaks to often
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        crystal: [latest]
+        include:
+          - os: ubuntu-latest
+            crystal: "1.17.0"
     runs-on: ${{ matrix.os }}
 
     steps:
+      - name: Download source
+        uses: actions/checkout@v7
+
       - name: Install Crystal
         uses: crystal-lang/install-crystal@v1
         with:
           crystal: ${{ matrix.crystal }}
 
-      - name: Download source
-        uses: actions/checkout@v3
-
-      - name: Install shards
-        run: shards install
+      - name: Show toolchain versions
+        run: |
+          crystal --version
+          shards --version
 
       - name: Check formatting
         run: crystal tool format --check
-        if: matrix.crystal != 'nightly' && matrix.os == 'ubuntu-latest'
+        if: matrix.crystal == 'latest' && matrix.os == 'ubuntu-latest'
 
       - name: Run specs
         run: crystal spec
