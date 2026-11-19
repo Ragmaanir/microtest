@@ -125,12 +125,14 @@ module Microtest
         {% positional_args = expression.args.reject { |arg| arg.is_a?(DoubleSplat) } %}
         {% double_splats = expression.args.select { |arg| arg.is_a?(DoubleSplat) } %}
 
-        # Crystal evaluates double splats before the receiver and other arguments.
-        %double_splats = Tuple.new(
-          {% for arg in double_splats %}
-            {{arg.exp}},
-          {% end %}
-        )
+        {% unless double_splats.empty? %}
+          # Crystal evaluates double splats before the receiver and other arguments.
+          %double_splats = Tuple.new(
+            {% for arg in double_splats %}
+              {{arg.exp}},
+            {% end %}
+          )
+        {% end %}
 
         {% if expression.receiver.is_a?(Nop) %}
           %receiver = {
@@ -157,11 +159,13 @@ module Microtest
 
         %named_args = [] of Microtest::PowerAssert::NamedArgNode
 
-        %double_splats.each do |args|
-          args.each do |name, value|
-            %named_args.push(Microtest::PowerAssert::NamedArgNode.new(name.to_s, value))
+        {% unless double_splats.empty? %}
+          %double_splats.each do |args|
+            args.each do |name, value|
+              %named_args.push(Microtest::PowerAssert::NamedArgNode.new(name.to_s, value))
+            end
           end
-        end
+        {% end %}
 
         # This tuple will contain the actual values, not reflection-nodes (NamedArgNode)
         # We need this to pass it to the actual invocation of the Call
