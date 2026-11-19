@@ -19,7 +19,7 @@ describe Microtest do
   end
 
   test "assert_raises" do
-    assert_raises(ArgumentError) do
+    assert_raises(ArgumentError, __FILE__, __LINE__) do
       raise ArgumentError.new("expected exception")
     end
 

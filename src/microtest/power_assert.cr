@@ -249,7 +249,7 @@ module Microtest
       end
     end
 
-    def assert_raises(exception_type : E.class, file : String = __FILE__, line : String = __LINE__, &block) forall E
+    def assert_raises(exception_type : E.class, file : String = __FILE__, line : Int32 = __LINE__, &block) forall E
       yield
     rescue e : E
       pass
