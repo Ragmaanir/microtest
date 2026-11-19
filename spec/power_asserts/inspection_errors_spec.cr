@@ -90,4 +90,20 @@ describe PowerAssertInspectionErrors do
       assert explode(true)
     end
   end
+
+  class CountedInspection
+    getter inspections = 0
+
+    def inspect(io : IO)
+      @inspections += 1
+      io << "abcdefghijklmnop"
+    end
+  end
+
+  test "array previews inspect only a bounded prefix" do
+    value = CountedInspection.new
+    wrapper = Microtest::PowerAssert::ValueWrapper.new(Array.new(20_000, value))
+    assert wrapper.simplified_value(64) == "[abcdefghijklmnop, abcdefghijklmnop, abcdefghijklmnop]"
+    assert value.inspections < 10
+  end
 end

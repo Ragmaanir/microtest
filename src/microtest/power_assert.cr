@@ -34,7 +34,7 @@ module Microtest
           String.build do |io|
             s = 0
             io << "["
-            io << v.map(&.inspect).take_while { |str|
+            io << v.each.map(&.inspect).take_while { |str|
               s += str.size + 2
               s < max_length
             }.join(", ")
