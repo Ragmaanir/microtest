@@ -129,4 +129,10 @@ describe Microtest do
     assert ctx.manually_aborted?
     assert !ctx.success?
   end
+
+  test "default seeds reproduce the context random sequence" do
+    ctx = Microtest::ExecutionContext.new([] of Microtest::Reporter, [] of Microtest::Test.class)
+    replay = Random.new(ctx.random_seed)
+    assert Array.new(3) { ctx.random.next_u } == Array.new(3) { replay.next_u }
+  end
 end

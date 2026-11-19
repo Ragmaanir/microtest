@@ -19,7 +19,7 @@ module Microtest
     getter! ended_at : Time
     @focus : Bool
 
-    def initialize(@reporters : Array(Reporter), @suites, @random_seed : UInt32 = Random.new_seed)
+    def initialize(@reporters : Array(Reporter), @suites, @random_seed : UInt32 = Random.new.next_u)
       @results = [] of TestResult
       @random = Random.new(@random_seed)
       @focus = @suites.any?(&.using_focus?)
