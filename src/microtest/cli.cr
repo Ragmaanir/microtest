@@ -41,18 +41,15 @@ end
 class GenerateReadmeCommand < Command
   class Readme
     def image(asset_name : String)
-      generate_image_from_html(asset_name)
-      file = "assets/#{asset_name}.jpg"
+      generate_image_from_ansi(asset_name)
+      file = "assets/#{asset_name}.svg"
       raise "Image does not exist: #{file}" unless File.exists?(file)
       "![missing](#{file}?raw=true)"
     end
 
-    def generate_image_from_html(asset_name : String)
-      Helpers.run_in_docker(%[wkhtmltoimage --width 800 /root/#{asset_name}.html /root/#{asset_name}.jpg])
-      # remove metadata
-      Helpers.run_in_docker(%[exiftool -all= -overwrite_original /root/#{asset_name}.jpg])
-
-      Helpers.fix_asset_permissions("#{asset_name}.jpg")
+    def generate_image_from_ansi(asset_name : String)
+      Helpers.run_in_docker(%[python3 /opt/microtest-renderer/render_svg.py /root/#{asset_name}.ansi /root/#{asset_name}.svg])
+      Helpers.fix_asset_permissions("#{asset_name}.svg")
     end
 
     ECR.def_to_s "README.md.ecr"
@@ -60,8 +57,8 @@ class GenerateReadmeCommand < Command
 
   def call
     puts "🔬 Build #{Helpers::DOCKER_IMAGE_NAME} docker image " \
-         "(aha, wkhtmltoimage, exiftool)" \
-         " to convert terminal output to html and then to jpg"
+         "(Python and Rich)" \
+         " to convert terminal output directly to SVG"
 
     Helpers.build_docker_image
 

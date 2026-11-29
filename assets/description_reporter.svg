@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1230.77 1000" width="800" height="650">
+<style>
+.terminal-2030145011-matrix { font-family: monospace; font-size: 20px; }
+.terminal-2030145011-r1 { fill: #ffffff }
+.terminal-2030145011-r2 { fill: #cd00cd;text-decoration: underline; }
+.terminal-2030145011-r3 { fill: #00dc00 }
+.terminal-2030145011-r4 { fill: #dcdc00 }
+.terminal-2030145011-r5 { fill: #dc0000 }
+.terminal-2030145011-r6 { fill: #646464 }
+.terminal-2030145011-r7 { fill: #dc0000;font-weight: bold }
+.terminal-2030145011-r8 { fill: #c8c8c8;font-weight: bold }
+.terminal-2030145011-r9 { fill: #c83232 }
+.terminal-2030145011-r10 { fill: #c80000 }
+.terminal-2030145011-r11 { fill: #fa5050;font-weight: bold }
+.terminal-2030145011-r12 { fill: #dc00dc }
+.terminal-2030145011-r13 { fill: #dcdc00;font-weight: bold }
+.terminal-2030145011-r14 { fill: #5a5afa }
+</style>
+<defs><clipPath id="terminal-2030145011-line-0">
+    <rect x="0" y="1.5" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-1">
+    <rect x="0" y="25.9" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-2">
+    <rect x="0" y="50.3" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-3">
+    <rect x="0" y="74.7" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-4">
+    <rect x="0" y="99.1" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-5">
+    <rect x="0" y="123.5" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-6">
+    <rect x="0" y="147.9" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-7">
+    <rect x="0" y="172.3" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-8">
+    <rect x="0" y="196.7" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-9">
+    <rect x="0" y="221.1" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-10">
+    <rect x="0" y="245.5" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-11">
+    <rect x="0" y="269.9" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-12">
+    <rect x="0" y="294.3" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-13">
+    <rect x="0" y="318.7" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-14">
+    <rect x="0" y="343.1" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-15">
+    <rect x="0" y="367.5" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-16">
+    <rect x="0" y="391.9" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-17">
+    <rect x="0" y="416.3" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-18">
+    <rect x="0" y="440.7" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-19">
+    <rect x="0" y="465.1" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-20">
+    <rect x="0" y="489.5" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-21">
+    <rect x="0" y="513.9" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-22">
+    <rect x="0" y="538.3" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-23">
+    <rect x="0" y="562.7" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-24">
+    <rect x="0" y="587.1" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-25">
+    <rect x="0" y="611.5" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-26">
+    <rect x="0" y="635.9" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-27">
+    <rect x="0" y="660.3" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-28">
+    <rect x="0" y="684.7" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-29">
+    <rect x="0" y="709.1" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-30">
+    <rect x="0" y="733.5" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-31">
+    <rect x="0" y="757.9" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-32">
+    <rect x="0" y="782.3" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-33">
+    <rect x="0" y="806.7" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-34">
+    <rect x="0" y="831.1" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-35">
+    <rect x="0" y="855.5" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-36">
+    <rect x="0" y="879.9" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-37">
+    <rect x="0" y="904.3" width="600" height="24.65" />
+            </clipPath>
+<clipPath id="terminal-2030145011-line-38">
+    <rect x="0" y="928.7" width="600" height="24.65" />
+            </clipPath></defs>
+<rect width="100%" height="100%" fill="black" />
+<g transform="translate(12,12)">
+
+<g class="terminal-2030145011-matrix"><text class="terminal-2030145011-r1" x="600" y="20" textLength="12" clip-path="url(#terminal-2030145011-line-0)">
+</text><text class="terminal-2030145011-r2" x="0" y="44.4" textLength="108" clip-path="url(#terminal-2030145011-line-1)">FirstTest</text><text class="terminal-2030145011-r1" x="600" y="44.4" textLength="12" clip-path="url(#terminal-2030145011-line-1)">
+</text><text class="terminal-2030145011-r3" x="12" y="68.8" textLength="12" clip-path="url(#terminal-2030145011-line-2)">✓</text><text class="terminal-2030145011-r1" x="24" y="68.8" textLength="96" clip-path="url(#terminal-2030145011-line-2)"> 177 ns </text><text class="terminal-2030145011-r3" x="120" y="68.8" textLength="84" clip-path="url(#terminal-2030145011-line-2)">success</text><text class="terminal-2030145011-r1" x="600" y="68.8" textLength="12" clip-path="url(#terminal-2030145011-line-2)">
+</text><text class="terminal-2030145011-r4" x="12" y="93.2" textLength="12" clip-path="url(#terminal-2030145011-line-3)">✓</text><text class="terminal-2030145011-r1" x="24" y="93.2" textLength="96" clip-path="url(#terminal-2030145011-line-3)">  19 µs </text><text class="terminal-2030145011-r4" x="120" y="93.2" textLength="108" clip-path="url(#terminal-2030145011-line-3)">skip this</text><text class="terminal-2030145011-r1" x="600" y="93.2" textLength="12" clip-path="url(#terminal-2030145011-line-3)">
+</text><text class="terminal-2030145011-r1" x="600" y="117.6" textLength="12" clip-path="url(#terminal-2030145011-line-4)">
+</text><text class="terminal-2030145011-r2" x="0" y="142" textLength="120" clip-path="url(#terminal-2030145011-line-5)">SecondTest</text><text class="terminal-2030145011-r1" x="600" y="142" textLength="12" clip-path="url(#terminal-2030145011-line-5)">
+</text><text class="terminal-2030145011-r5" x="12" y="166.4" textLength="12" clip-path="url(#terminal-2030145011-line-6)">✕</text><text class="terminal-2030145011-r1" x="24" y="166.4" textLength="96" clip-path="url(#terminal-2030145011-line-6)">  13 µs </text><text class="terminal-2030145011-r5" x="120" y="166.4" textLength="156" clip-path="url(#terminal-2030145011-line-6)">first failure</text><text class="terminal-2030145011-r1" x="600" y="166.4" textLength="12" clip-path="url(#terminal-2030145011-line-6)">
+</text><text class="terminal-2030145011-r5" x="12" y="190.8" textLength="12" clip-path="url(#terminal-2030145011-line-7)">✕</text><text class="terminal-2030145011-r1" x="24" y="190.8" textLength="96" clip-path="url(#terminal-2030145011-line-7)">   5 µs </text><text class="terminal-2030145011-r5" x="120" y="190.8" textLength="60" clip-path="url(#terminal-2030145011-line-7)">error</text><text class="terminal-2030145011-r1" x="600" y="190.8" textLength="12" clip-path="url(#terminal-2030145011-line-7)">
+</text><text class="terminal-2030145011-r1" x="600" y="215.2" textLength="12" clip-path="url(#terminal-2030145011-line-8)">
+</text><text class="terminal-2030145011-r4" x="0" y="239.6" textLength="312" clip-path="url(#terminal-2030145011-line-9)">skip_this: not implemented</text><text class="terminal-2030145011-r6" x="312" y="239.6" textLength="288" clip-path="url(#terminal-2030145011-line-9)"> in SPEC: spec/test.cr:5</text><text class="terminal-2030145011-r1" x="600" y="239.6" textLength="12" clip-path="url(#terminal-2030145011-line-9)">
+</text><text class="terminal-2030145011-r1" x="600" y="264" textLength="12" clip-path="url(#terminal-2030145011-line-10)">
+</text><text class="terminal-2030145011-r7" x="0" y="288.4" textLength="360" clip-path="url(#terminal-2030145011-line-11)"># 1  SecondTest#first_failure </text><text class="terminal-2030145011-r8" x="360" y="288.4" textLength="240" clip-path="url(#terminal-2030145011-line-11)">SPEC: spec/test.cr:5</text><text class="terminal-2030145011-r1" x="600" y="288.4" textLength="12" clip-path="url(#terminal-2030145011-line-11)">
+</text><text class="terminal-2030145011-r9" x="0" y="312.8" textLength="12" clip-path="url(#terminal-2030145011-line-12)">┏</text><text class="terminal-2030145011-r10" x="24" y="312.8" textLength="72" clip-path="url(#terminal-2030145011-line-12)">assert</text><text class="terminal-2030145011-r11" x="108" y="312.8" textLength="144" clip-path="url(#terminal-2030145011-line-12)">a == (b * 2)</text><text class="terminal-2030145011-r1" x="600" y="312.8" textLength="12" clip-path="url(#terminal-2030145011-line-12)">
+</text><text class="terminal-2030145011-r9" x="0" y="337.2" textLength="12" clip-path="url(#terminal-2030145011-line-13)">┗</text><text class="terminal-2030145011-r1" x="12" y="337.2" textLength="24" clip-path="url(#terminal-2030145011-line-13)"> 5</text><text class="terminal-2030145011-r6" x="36" y="337.2" textLength="48" clip-path="url(#terminal-2030145011-line-13)"> == </text><text class="terminal-2030145011-r1" x="84" y="337.2" textLength="24" clip-path="url(#terminal-2030145011-line-13)">14</text><text class="terminal-2030145011-r1" x="600" y="337.2" textLength="12" clip-path="url(#terminal-2030145011-line-13)">
+</text><text class="terminal-2030145011-r1" x="600" y="361.6" textLength="12" clip-path="url(#terminal-2030145011-line-14)">
+</text><text class="terminal-2030145011-r1" x="600" y="386" textLength="12" clip-path="url(#terminal-2030145011-line-15)">
+</text><text class="terminal-2030145011-r7" x="0" y="410.4" textLength="264" clip-path="url(#terminal-2030145011-line-16)"># 2  SecondTest#error </text><text class="terminal-2030145011-r8" x="264" y="410.4" textLength="240" clip-path="url(#terminal-2030145011-line-16)">SPEC: spec/test.cr:5</text><text class="terminal-2030145011-r1" x="600" y="410.4" textLength="12" clip-path="url(#terminal-2030145011-line-16)">
+</text><text class="terminal-2030145011-r1" x="0" y="434.8" textLength="204" clip-path="url(#terminal-2030145011-line-17)">Oh, this is wrong</text><text class="terminal-2030145011-r1" x="600" y="434.8" textLength="12" clip-path="url(#terminal-2030145011-line-17)">
+</text><text class="terminal-2030145011-r6" x="0" y="459.2" textLength="12" clip-path="url(#terminal-2030145011-line-18)">┏</text><text class="terminal-2030145011-r6" x="24" y="459.2" textLength="396" clip-path="url(#terminal-2030145011-line-18)">CRY: /crystal/system/unix/main.cr</text><text class="terminal-2030145011-r6" x="420" y="459.2" textLength="36" clip-path="url(#terminal-2030145011-line-18)">:9 </text><text class="terminal-2030145011-r6" x="456" y="459.2" textLength="48" clip-path="url(#terminal-2030145011-line-18)">main</text><text class="terminal-2030145011-r1" x="600" y="459.2" textLength="12" clip-path="url(#terminal-2030145011-line-18)">
+</text><text class="terminal-2030145011-r6" x="0" y="483.6" textLength="12" clip-path="url(#terminal-2030145011-line-19)">┃</text><text class="terminal-2030145011-r6" x="24" y="483.6" textLength="252" clip-path="url(#terminal-2030145011-line-19)">CRY: /crystal/main.cr</text><text class="terminal-2030145011-r6" x="276" y="483.6" textLength="60" clip-path="url(#terminal-2030145011-line-19)">:160 </text><text class="terminal-2030145011-r6" x="336" y="483.6" textLength="48" clip-path="url(#terminal-2030145011-line-19)">main</text><text class="terminal-2030145011-r1" x="600" y="483.6" textLength="12" clip-path="url(#terminal-2030145011-line-19)">
+</text><text class="terminal-2030145011-r6" x="0" y="508" textLength="12" clip-path="url(#terminal-2030145011-line-20)">┃</text><text class="terminal-2030145011-r6" x="24" y="508" textLength="252" clip-path="url(#terminal-2030145011-line-20)">CRY: /crystal/main.cr</text><text class="terminal-2030145011-r6" x="276" y="508" textLength="60" clip-path="url(#terminal-2030145011-line-20)">:174 </text><text class="terminal-2030145011-r6" x="336" y="508" textLength="168" clip-path="url(#terminal-2030145011-line-20)">main_user_code</text><text class="terminal-2030145011-r1" x="600" y="508" textLength="12" clip-path="url(#terminal-2030145011-line-20)">
+</text><text class="terminal-2030145011-r6" x="0" y="532.4" textLength="12" clip-path="url(#terminal-2030145011-line-21)">┃</text><text class="terminal-2030145011-r12" x="24" y="532.4" textLength="216" clip-path="url(#terminal-2030145011-line-21)">SPEC: spec/test.cr</text><text class="terminal-2030145011-r6" x="240" y="532.4" textLength="36" clip-path="url(#terminal-2030145011-line-21)">:7 </text><text class="terminal-2030145011-r4" x="276" y="532.4" textLength="168" clip-path="url(#terminal-2030145011-line-21)">__crystal_main</text><text class="terminal-2030145011-r1" x="600" y="532.4" textLength="12" clip-path="url(#terminal-2030145011-line-21)">
+</text><text class="terminal-2030145011-r6" x="0" y="556.8" textLength="12" clip-path="url(#terminal-2030145011-line-22)">┃</text><text class="terminal-2030145011-r12" x="24" y="556.8" textLength="252" clip-path="url(#terminal-2030145011-line-22)">APP: src/microtest.cr</text><text class="terminal-2030145011-r6" x="276" y="556.8" textLength="60" clip-path="url(#terminal-2030145011-line-22)">:110 </text><text class="terminal-2030145011-r4" x="336" y="556.8" textLength="48" clip-path="url(#terminal-2030145011-line-22)">run!</text><text class="terminal-2030145011-r1" x="600" y="556.8" textLength="12" clip-path="url(#terminal-2030145011-line-22)">
+</text><text class="terminal-2030145011-r6" x="0" y="581.2" textLength="12" clip-path="url(#terminal-2030145011-line-23)">┃</text><text class="terminal-2030145011-r12" x="24" y="581.2" textLength="252" clip-path="url(#terminal-2030145011-line-23)">APP: src/microtest.cr</text><text class="terminal-2030145011-r6" x="276" y="581.2" textLength="48" clip-path="url(#terminal-2030145011-line-23)">:99 </text><text class="terminal-2030145011-r4" x="324" y="581.2" textLength="36" clip-path="url(#terminal-2030145011-line-23)">run</text><text class="terminal-2030145011-r1" x="600" y="581.2" textLength="12" clip-path="url(#terminal-2030145011-line-23)">
+</text><text class="terminal-2030145011-r6" x="0" y="605.6" textLength="12" clip-path="url(#terminal-2030145011-line-24)">┃</text><text class="terminal-2030145011-r12" x="24" y="605.6" textLength="252" clip-path="url(#terminal-2030145011-line-24)">APP: src/microtest.cr</text><text class="terminal-2030145011-r6" x="276" y="605.6" textLength="60" clip-path="url(#terminal-2030145011-line-24)">:101 </text><text class="terminal-2030145011-r4" x="336" y="605.6" textLength="36" clip-path="url(#terminal-2030145011-line-24)">run</text><text class="terminal-2030145011-r1" x="600" y="605.6" textLength="12" clip-path="url(#terminal-2030145011-line-24)">
+</text><text class="terminal-2030145011-r6" x="0" y="630" textLength="12" clip-path="url(#terminal-2030145011-line-25)">┃</text><text class="terminal-2030145011-r12" x="24" y="630" textLength="336" clip-path="url(#terminal-2030145011-line-25)">APP: src/microtest/runner.cr</text><text class="terminal-2030145011-r6" x="360" y="630" textLength="48" clip-path="url(#terminal-2030145011-line-25)">:26 </text><text class="terminal-2030145011-r4" x="408" y="630" textLength="48" clip-path="url(#terminal-2030145011-line-25)">call</text><text class="terminal-2030145011-r1" x="600" y="630" textLength="12" clip-path="url(#terminal-2030145011-line-25)">
+</text><text class="terminal-2030145011-r6" x="0" y="654.4" textLength="12" clip-path="url(#terminal-2030145011-line-26)">┃</text><text class="terminal-2030145011-r12" x="24" y="654.4" textLength="312" clip-path="url(#terminal-2030145011-line-26)">APP: src/microtest/test.cr</text><text class="terminal-2030145011-r6" x="336" y="654.4" textLength="48" clip-path="url(#terminal-2030145011-line-26)">:37 </text><text class="terminal-2030145011-r4" x="384" y="654.4" textLength="108" clip-path="url(#terminal-2030145011-line-26)">run_tests</text><text class="terminal-2030145011-r1" x="600" y="654.4" textLength="12" clip-path="url(#terminal-2030145011-line-26)">
+</text><text class="terminal-2030145011-r6" x="0" y="678.8" textLength="12" clip-path="url(#terminal-2030145011-line-27)">┃</text><text class="terminal-2030145011-r12" x="24" y="678.8" textLength="396" clip-path="url(#terminal-2030145011-line-27)">APP: src/microtest/test_method.cr</text><text class="terminal-2030145011-r6" x="420" y="678.8" textLength="48" clip-path="url(#terminal-2030145011-line-27)">:29 </text><text class="terminal-2030145011-r4" x="468" y="678.8" textLength="48" clip-path="url(#terminal-2030145011-line-27)">call</text><text class="terminal-2030145011-r1" x="600" y="678.8" textLength="12" clip-path="url(#terminal-2030145011-line-27)">
+</text><text class="terminal-2030145011-r6" x="0" y="703.2" textLength="12" clip-path="url(#terminal-2030145011-line-28)">┃</text><text class="terminal-2030145011-r12" x="24" y="703.2" textLength="216" clip-path="url(#terminal-2030145011-line-28)">SPEC: spec/test.cr</text><text class="terminal-2030145011-r6" x="240" y="703.2" textLength="36" clip-path="url(#terminal-2030145011-line-28)">:5 </text><text class="terminal-2030145011-r4" x="276" y="703.2" textLength="24" clip-path="url(#terminal-2030145011-line-28)">-&gt;</text><text class="terminal-2030145011-r1" x="600" y="703.2" textLength="12" clip-path="url(#terminal-2030145011-line-28)">
+</text><text class="terminal-2030145011-r6" x="0" y="727.6" textLength="12" clip-path="url(#terminal-2030145011-line-29)">┃</text><text class="terminal-2030145011-r12" x="24" y="727.6" textLength="312" clip-path="url(#terminal-2030145011-line-29)">APP: src/microtest/test.cr</text><text class="terminal-2030145011-r6" x="336" y="727.6" textLength="48" clip-path="url(#terminal-2030145011-line-29)">:53 </text><text class="terminal-2030145011-r4" x="384" y="727.6" textLength="96" clip-path="url(#terminal-2030145011-line-29)">run_test</text><text class="terminal-2030145011-r1" x="600" y="727.6" textLength="12" clip-path="url(#terminal-2030145011-line-29)">
+</text><text class="terminal-2030145011-r6" x="0" y="752" textLength="12" clip-path="url(#terminal-2030145011-line-30)">┃</text><text class="terminal-2030145011-r12" x="24" y="752" textLength="312" clip-path="url(#terminal-2030145011-line-30)">APP: src/microtest/test.cr</text><text class="terminal-2030145011-r6" x="336" y="752" textLength="48" clip-path="url(#terminal-2030145011-line-30)">:94 </text><text class="terminal-2030145011-r4" x="384" y="752" textLength="144" clip-path="url(#terminal-2030145011-line-30)">around_hooks</text><text class="terminal-2030145011-r1" x="600" y="752" textLength="12" clip-path="url(#terminal-2030145011-line-30)">
+</text><text class="terminal-2030145011-r6" x="0" y="776.4" textLength="12" clip-path="url(#terminal-2030145011-line-31)">┃</text><text class="terminal-2030145011-r12" x="24" y="776.4" textLength="312" clip-path="url(#terminal-2030145011-line-31)">APP: src/microtest/test.cr</text><text class="terminal-2030145011-r6" x="336" y="776.4" textLength="48" clip-path="url(#terminal-2030145011-line-31)">:58 </text><text class="terminal-2030145011-r4" x="384" y="776.4" textLength="24" clip-path="url(#terminal-2030145011-line-31)">-&gt;</text><text class="terminal-2030145011-r1" x="600" y="776.4" textLength="12" clip-path="url(#terminal-2030145011-line-31)">
+</text><text class="terminal-2030145011-r6" x="0" y="800.8" textLength="12" clip-path="url(#terminal-2030145011-line-32)">┃</text><text class="terminal-2030145011-r12" x="24" y="800.8" textLength="216" clip-path="url(#terminal-2030145011-line-32)">SPEC: spec/test.cr</text><text class="terminal-2030145011-r6" x="240" y="800.8" textLength="36" clip-path="url(#terminal-2030145011-line-32)">:5 </text><text class="terminal-2030145011-r4" x="276" y="800.8" textLength="24" clip-path="url(#terminal-2030145011-line-32)">-&gt;</text><text class="terminal-2030145011-r1" x="600" y="800.8" textLength="12" clip-path="url(#terminal-2030145011-line-32)">
+</text><text class="terminal-2030145011-r6" x="0" y="825.2" textLength="12" clip-path="url(#terminal-2030145011-line-33)">┃</text><text class="terminal-2030145011-r12" x="24" y="825.2" textLength="216" clip-path="url(#terminal-2030145011-line-33)">SPEC: spec/test.cr</text><text class="terminal-2030145011-r6" x="240" y="825.2" textLength="36" clip-path="url(#terminal-2030145011-line-33)">:5 </text><text class="terminal-2030145011-r13" x="276" y="825.2" textLength="132" clip-path="url(#terminal-2030145011-line-33)">test__error</text><text class="terminal-2030145011-r1" x="600" y="825.2" textLength="12" clip-path="url(#terminal-2030145011-line-33)">
+</text><text class="terminal-2030145011-r6" x="0" y="849.6" textLength="12" clip-path="url(#terminal-2030145011-line-34)">┗</text><text class="terminal-2030145011-r12" x="24" y="849.6" textLength="216" clip-path="url(#terminal-2030145011-line-34)">SPEC: spec/test.cr</text><text class="terminal-2030145011-r6" x="240" y="849.6" textLength="36" clip-path="url(#terminal-2030145011-line-34)">:5 </text><text class="terminal-2030145011-r4" x="276" y="849.6" textLength="168" clip-path="url(#terminal-2030145011-line-34)">raise_an_error</text><text class="terminal-2030145011-r1" x="600" y="849.6" textLength="12" clip-path="url(#terminal-2030145011-line-34)">
+</text><text class="terminal-2030145011-r1" x="600" y="874" textLength="12" clip-path="url(#terminal-2030145011-line-35)">
+</text><text class="terminal-2030145011-r1" x="600" y="898.4" textLength="12" clip-path="url(#terminal-2030145011-line-36)">
+</text><text class="terminal-2030145011-r14" x="0" y="922.8" textLength="96" clip-path="url(#terminal-2030145011-line-37)">Executed</text><text class="terminal-2030145011-r14" x="96" y="922.8" textLength="60" clip-path="url(#terminal-2030145011-line-37)"> 4/4 </text><text class="terminal-2030145011-r14" x="156" y="922.8" textLength="312" clip-path="url(#terminal-2030145011-line-37)">tests in 149µs with seed 1</text><text class="terminal-2030145011-r1" x="600" y="922.8" textLength="12" clip-path="url(#terminal-2030145011-line-37)">
+</text><text class="terminal-2030145011-r3" x="0" y="947.2" textLength="120" clip-path="url(#terminal-2030145011-line-38)">Success: 1</text><text class="terminal-2030145011-r1" x="120" y="947.2" textLength="24" clip-path="url(#terminal-2030145011-line-38)">, </text><text class="terminal-2030145011-r4" x="144" y="947.2" textLength="96" clip-path="url(#terminal-2030145011-line-38)">Skips: 1</text><text class="terminal-2030145011-r1" x="240" y="947.2" textLength="24" clip-path="url(#terminal-2030145011-line-38)">, </text><text class="terminal-2030145011-r5" x="264" y="947.2" textLength="132" clip-path="url(#terminal-2030145011-line-38)">Failures: 2</text><text class="terminal-2030145011-r1" x="600" y="947.2" textLength="12" clip-path="url(#terminal-2030145011-line-38)">
+</text><text class="terminal-2030145011-r1" x="600" y="971.6" textLength="12" clip-path="url(#terminal-2030145011-line-39)">
+</text></g>
+</g>
+</svg>

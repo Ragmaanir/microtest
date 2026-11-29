@@ -35,13 +35,9 @@ module Helpers
     end
   end
 
-  # convert text via "aha" to html
-  def self.save_console_output(result : MicrotestStdoutResult, target : String, title = "", bg = "black")
-    escaped = Process.quote(result.to_s)
-
-    run_in_docker(%[echo #{escaped} | aha --#{bg} --title "#{title}" > /root/#{target}.html])
-
-    fix_asset_permissions("#{target}.html")
+  # Keep the ANSI output for SVG generation and reproducible rendering checks.
+  def self.save_console_output(result : MicrotestStdoutResult, target : String)
+    File.write("assets/#{target}.ansi", result.to_s)
   end
 
   def self.fix_asset_permissions(file : String)

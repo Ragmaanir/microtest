@@ -3,3 +3,4 @@ src
 spec
 lib
 assets
+**/__pycache__

@@ -103,11 +103,11 @@ end
 
 Generates:
 
-![missing](assets/assertion_failure.jpg?raw=true)
+![missing](assets/assertion_failure.svg?raw=true)
 
 ### Microtest Test Output (microtest tests using progress reporter)
 
-![missing](assets/spec.jpg?raw=true)
+![missing](assets/spec.svg?raw=true)
 
 ## Reporters
 
@@ -157,10 +157,10 @@ end
 ```
 
 ### Progress Reporter
-![missing](assets/progress_reporter.jpg?raw=true)
+![missing](assets/progress_reporter.svg?raw=true)
 
 ### Description Reporter
-![missing](assets/description_reporter.jpg?raw=true)
+![missing](assets/description_reporter.svg?raw=true)
 
 ### When focus active
 
@@ -178,7 +178,7 @@ end
 
 ```
 
-![missing](assets/focus.jpg?raw=true)
+![missing](assets/focus.svg?raw=true)
 
 ## Development
 

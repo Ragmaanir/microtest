@@ -1,1 +1,4 @@
 * text=auto eol=lf
+
+# Captured terminal output intentionally includes trailing blank lines.
+assets/*.ansi whitespace=-blank-at-eof
