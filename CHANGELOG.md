@@ -1,6 +1,6 @@
 # Changelog
 
-### Unreleased
+### 2.0.0 — 2026-12-02
 
 Changes since 1.2.9. The minimum supported Crystal version remains 1.17.0.
 

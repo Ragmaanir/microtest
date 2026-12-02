@@ -1,6 +1,6 @@
 # 🔬 microtest [![Crystal CI](https://github.com/Ragmaanir/microtest/actions/workflows/crystal.yml/badge.svg)](https://github.com/Ragmaanir/microtest/actions/workflows/crystal.yml)
 
-### Version 1.2.9
+### Version 2.0.0
 
 A small testing framework inspired by minitest/minitest.cr.
 
@@ -29,7 +29,7 @@ Add this to your application's `shard.yml`:
 development_dependencies:
   microtest:
     github: ragmaanir/microtest
-    version: ~> 1.2.9
+    version: ~> 2.0.0
 ```
 
 And add this to your `spec_helper.cr`:

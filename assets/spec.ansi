@@ -4,7 +4,7 @@
 
  [38;2;0;220;0m✓[39m   3 s  [38;2;0;220;0mSummaryAndProgressRepoterExampleTest#image[39m
  [38;2;0;220;0m✓[39m   2 s  [38;2;0;220;0mMicrotest::BacktracePrinterTest#test_programs_run_without_debug_information[39m
- [38;2;0;220;0m✓[39m   2 s  [38;2;0;220;0mMicrotestHooksTest#error_in_after_hook[39m
+ [38;2;0;220;0m✓[39m   2 s  [38;2;0;220;0mHookCleanupChainTest#global_after_macro_runs_after_a_failing_local_hook[39m
 
 [38;2;90;90;250mExecuted[39m[38;2;90;90;250m 113/113 [39m[38;2;90;90;250mtests in 1m with seed 1[39m
 [38;2;0;220;0mSuccess: 113[39m, Skips: 0, Failures: 0

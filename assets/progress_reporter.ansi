@@ -28,6 +28,6 @@ Oh, this is wrong
 [38;2;100;100;100m┗[39m [38;2;220;0;220mSPEC: spec/test.cr[39m[38;2;100;100;100m:5 [39m[38;2;220;220;0mraise_an_error[39m
 
 
-[38;2;90;90;250mExecuted[39m[38;2;90;90;250m 4/4 [39m[38;2;90;90;250mtests in 105µs with seed 1[39m
+[38;2;90;90;250mExecuted[39m[38;2;90;90;250m 4/4 [39m[38;2;90;90;250mtests in 110µs with seed 1[39m
 [38;2;0;220;0mSuccess: 1[39m, [38;2;220;220;0mSkips: 1[39m, [38;2;220;0;0mFailures: 2[39m
 
